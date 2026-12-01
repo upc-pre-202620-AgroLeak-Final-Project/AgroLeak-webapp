@@ -17,7 +17,7 @@ import { I18nService } from '../../../core/i18n/i18n.service';
     <section class="hero">
       <div class="brand"><span>A</span><strong>AgroLeak</strong></div>
       <div class="hero-copy"><div class="eyebrow">IoT + DDD + Smart Agriculture</div><h1>{{i18n.t('login.heroTitle')}}</h1><p>{{i18n.t('login.heroText')}}</p></div>
-      <div class="sensor-card"><span class="pulse"></span><div><small>{{i18n.t('login.demo')}}</small><strong>demo@agroleak.local</strong><small>AgroLeakDemo123!</small></div></div>
+      <div class="sensor-card"><span class="pulse"></span><div><small>{{i18n.t('login.demo')}}</small><strong>maestro@agroleak.local</strong><small>AgroLeakDemo2026!</small></div></div>
     </section>
     <main class="auth-card">
       <button class="lang" mat-button (click)="i18n.toggle()"><mat-icon>language</mat-icon>{{i18n.label()}}</button>
@@ -38,6 +38,6 @@ import { I18nService } from '../../../core/i18n/i18n.service';
 export class LoginPageComponent{
   readonly i18n=inject(I18nService); private readonly fb=inject(FormBuilder); private readonly auth=inject(AuthFacade); private readonly router=inject(Router);
   readonly loading=signal(false); readonly error=signal('');
-  readonly form=this.fb.nonNullable.group({email:['demo@agroleak.local',[Validators.required,Validators.email]],password:['AgroLeakDemo123!',[Validators.required,Validators.minLength(8)]]});
+  readonly form=this.fb.nonNullable.group({email:['maestro@agroleak.local',[Validators.required,Validators.email]],password:['AgroLeakDemo2026!',[Validators.required,Validators.minLength(8)]]});
   submit(){ if(this.form.invalid)return; this.loading.set(true);this.error.set(''); this.auth.login(this.form.getRawValue()).subscribe({next:()=>this.router.navigate(['/dashboard']),error:e=>{this.loading.set(false);this.error.set(e?.error?.message||this.i18n.t('auth.invalidCredentials'));}}); }
 }

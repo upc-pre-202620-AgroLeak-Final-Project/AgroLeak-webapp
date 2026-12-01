@@ -59,8 +59,8 @@ http://localhost:4200
 ### Usuario demo del backend
 
 ```text
-Email:    demo@agroleak.local
-Password: AgroLeakDemo123!
+Email:    maestro@agroleak.local
+Password: AgroLeakDemo2026!
 ```
 
 El formulario de login viene precargado con estas credenciales para facilitar la exposición.
@@ -76,8 +76,8 @@ src/environments/environment.production.ts
 Cambiar:
 
 ```ts
-backendUrl: 'https://api.agroleak.example',
-apiUrl: 'https://api.agroleak.example/api/v1'
+backendUrl: 'https://agroleak-backend.onrender.com',
+apiUrl: 'https://agroleak-backend.onrender.com/api/v1'
 ```
 
 Y asegurar que `CORS_ALLOWED_ORIGINS` del backend incluya el dominio real del frontend.

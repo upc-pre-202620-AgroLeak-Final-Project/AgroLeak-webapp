@@ -86,7 +86,7 @@
   "irrigation.open": "Abrir válvula",
   "irrigation.close": "Cerrar válvula",
   "irrigation.mode": "Modo de operación",
-  "irrigation.modeHint": "MANUAL está operativo; AUTO_SAFE queda preparado para la evolución del proyecto.",
+  "irrigation.modeHint": "El control manual está operativo; la automatización segura queda como evolución futura.",
   "irrigation.monitorOnly": "Solo observa; no ejecuta control automático.",
   "irrigation.manual": "Permite comandos OPEN/CLOSE desde la plataforma.",
   "irrigation.autoSafe": "Configurado como roadmap; la automatización real permanece fuera del 80%.",

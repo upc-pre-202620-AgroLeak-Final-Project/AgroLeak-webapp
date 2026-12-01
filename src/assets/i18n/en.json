@@ -86,7 +86,7 @@
   "irrigation.open": "Open valve",
   "irrigation.close": "Close valve",
   "irrigation.mode": "Operation mode",
-  "irrigation.modeHint": "MANUAL is operational; AUTO_SAFE is prepared for future evolution.",
+  "irrigation.modeHint": "Manual control is operational; safe automation remains a future evolution.",
   "irrigation.monitorOnly": "Observe only; no automatic control.",
   "irrigation.manual": "Allows OPEN/CLOSE commands from the platform.",
   "irrigation.autoSafe": "Roadmap configuration; real automation remains outside the 80% scope.",
